@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="ThreadsES.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:ThreadsES"
+    FlyoutBehavior="Disabled">
+
+    <!-- Title removed; explicit empty Title to suppress header text -->
+    <ShellContent
+        Route="MainPage"
+        Title=""
+        ContentTemplate="{DataTemplate local:MainPage}" />
+</Shell>
